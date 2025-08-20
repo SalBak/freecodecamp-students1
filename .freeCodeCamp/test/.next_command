@@ -72,3 +72,4 @@ touch insert_data.sh
 chmod +x insert_data.sh
 pwd
 ./insert_data.sg
+./insert_data.sh
