@@ -74,3 +74,4 @@ pwd
 ./insert_data.sg
 ./insert_data.sh
 ./insert_data.sh
+declare -p IFS
