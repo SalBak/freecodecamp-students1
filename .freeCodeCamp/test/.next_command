@@ -108,3 +108,6 @@ cp students.csv students_test.csv
 ./insert_data.sh
 ./insert_data.sh
 ./insert_data.sh
+./insert_data.sh
+./insert_data.sh
+./insert_data.sh
